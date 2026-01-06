@@ -1,5 +1,7 @@
 # Chapter 1: Kiến thức nền tảng
 
+ [Lesson 0: Máy tính lưu trữ dữ liệu như thế nào? (Hệ nhị phân, bit, byte)](Lesson-0)
+
  [Lesson 1: Biến trong C#](Lesson-1)
 
  [Lesson 2: Các kiểu dữ liệu, toán tử, ép kiểu trong C#](Lesson-2)
