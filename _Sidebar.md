@@ -1,4 +1,4 @@
-### Lesson material
+### Material
 
  [Chapter 1: Kiến thức nền tảng](Fundamentals)
 
