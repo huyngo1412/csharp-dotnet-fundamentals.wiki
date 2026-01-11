@@ -118,7 +118,8 @@ Trong C#, Decimal là kiểu dữ liệu số thực có độ chính xác cao, 
 | `Decimal` | 128-bit  | ±1,0x<sup>10<sup>-28</sup></sup> → ±7,9228x<sup>10<sup>28</sup></sup> | m/M |
 
 ```csharp
-De
+Decimal dec = 0.3m;
+Console.WriteLine();
 ```
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
