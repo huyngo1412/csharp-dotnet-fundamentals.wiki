@@ -1,6 +1,4 @@
-# Các kiểu dữ liệu trong C#
-
-## A. Kiểu dữ liệu giá trị (Value Types)
+# A. Kiểu dữ liệu giá trị (Value Types)
 
 Trong C#, **Value Type** là kiểu dữ liệu mà **giá trị của biến được lưu trực tiếp trong bộ nhớ**.  
 Các kiểu dữ liệu này kế thừa từ `System.ValueType` và thường được dùng để biểu diễn **những dữ liệu đơn giản** như số, ký tự hoặc giá trị logic, bao gồm cả **có dấu và không dấu**.
@@ -170,6 +168,9 @@ bool bo = true;
 Console.WriteLine($"bo: {bo}");
 Console.WriteLine($"bo: {bo}"); //Kết quả của phép so sánh là một giá trị bool
 ```
+
+# B. Kiểu dữ liệu tham chiếu (Reference Types)
+
 
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
