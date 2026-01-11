@@ -170,6 +170,42 @@ Console.WriteLine($"bo: {bo}"); //Kết quả của phép so sánh là một gi�
 ```
 
 # B. Kiểu dữ liệu tham chiếu (Reference Types)
+Kiểu dữ liệu tham chiếu (Reference Data Types)  là kiểu dữ liệu mà biến không lưu trực tiếp giá trị, mà lưu địa chỉ trong bộ nhớ của giá trị đó. Nói cách khác, biến tham chiếu tới đối tượng chứ không chứa bản thân dữ liệu.
+
+Khi nhiều biến cùng tham chiếu đến một vùng, thì khi một biến thay đổi giá trị trong vùng nhớ đó thì tất cả các biến khác cùng tham chiếu đến vùng nhớ đó đều bị ảnh hưởng.(khác với string - string là kiểu dữ liệu tham chiếu bất biến)
+## 5. Kiểu dữ liệu chuỗi (string) 
+String là kiểu dữ liệu tham chiếu nhưng là kiểu bất biến (Immutable) không thể thay đổi giá trị:
+
+* Không thể sửa nội dung đã tạo
+* Mọi thay đổi thực chất là tạo một chuỗi mới và trỏ biến sang chuỗi mới
+
+### Example
+```csharp
+string str1 = "abc"; // Biến str1 đang tham chiếu đến vùng nhớ chứa giá trị "abc"
+str1 = str1 + "d"; // Tạo chuỗi mới và trỏ sang vùng nhớ chứa "abcd"
+```
+
+Có hai cách khởi tạo string cho biến nhưng hai cách khởi tạo này sẽ tham chiếu đến hai vùng nhớ riêng biệt
+
+### Example
+```csharp
+string str1 = "abc"; //Lưu trong string pool
+string str2 = new string(new[] { 'a', 'b', 'c' });//tạo object mới (Không nằm trong string pool)
+Console.WriteLine($"str1 == str2 (so nội dung): {str1 == str2}"); // true
+Console.WriteLine($"ReferenceEquals(str1, str2) (so reference): {object.ReferenceEquals(str1, str2)}"); // false
+```
+
+Ở ví dụ trên khi khai báo string a = "..." thì biến a sẽ tham chiếu đến vùng nhớ trong string pool. khi khai báo string bằng từ khóa new biến a lúc này sẽ không được lưu trong string pool mà được lưu ở heap. Tuy nhiên cả hai object được khai báo đều nằm trong managed heap.
+
+Khi sử dụng toán tử == trong C# sẽ khác với java. Trong khi java với toán tử == sẽ so sánh vùng nhớ được tham chiếu, thì trong C# toán tử == khi so sánh 2 chuỗi ở hai vùng nhớ khác nhau thì chỉ so sánh chuỗi kí tự
+
+### Output
+```
+str1 == str2 (so nội dung): true
+ReferenceEquals(str1, str2) (so reference): false}
+```
+
+
 
 
 # 👉 Tham khảo thêm:
@@ -177,6 +213,7 @@ Console.WriteLine($"bo: {bo}"); //Kết quả của phép so sánh là một gi�
 ### [Biểu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
 ### [Boxing và Unboxing trong C#](Boxing-Unboxing-In-C#)
 ### [Truyền tham chiếu và tham trị trong C#](Pass-By-Value-Vs-Reference-In-CSharp)
+### [Sự khác nhau giữa bộ nhớ heap và stack ](Stack-vs-heap)
 ### [Thao tác xử lí chuỗi(string) và string pool?](Lesson-8)
 
 
