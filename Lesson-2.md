@@ -138,6 +138,8 @@ decimal 0.1m + 0.2m = 0.3
 
 ---
 
+
+
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
 ### [Biểu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
