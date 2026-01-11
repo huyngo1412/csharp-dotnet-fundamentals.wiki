@@ -178,7 +178,7 @@ Biến tham chiếu không có vị trí lưu trữ cố định: có thể tồ
 Đặc trưng 
 * Nhiều biến có thể cùng tham chiếu đến một đối tượng
 * Việc thay đổi trạng thái đối tượng thông qua một tham chiếu sẽ ảnh hưởng trực tiếp đến tất cả các tham chiếu còn lại
-* Phép gán giữa hai biến tham chiếu thực chất chỉ sao chép địa chỉ, không sao chép dữ liệu như kiếu giá trị (Value type).
+* Phép gán giữa hai biến tham chiếu thực chất chỉ sao chép địa chỉ, không sao chép dữ liệu như kiểu giá trị (Value type).
 
 ---
 
@@ -190,7 +190,7 @@ Bất biến ở đây có nghĩa là đối tượng không thể bị thay đ�
 Mọi thao tác thay đổi chuỗi thực chất là:
 
 * Cấp phát một đối tượng string mới.
-* Cập nhập lại tham chiếu của biến.
+* Cập nhật lại tham chiếu của biến.
 
 ### Example
 ```csharp
@@ -267,7 +267,7 @@ int unboxed = (int)boxed; // unboxing (cần cast)
 ```
 
 # C.Từ khóa var trong c#
-var không phải là một kiểu dữ liệu mà là từ khóa hổ trợ suy luận kiểu dữ liệu tại compile-time. Kiểu dữ liệu sẽ được xác định ngay sau khi gán giá trị cho biến. Lúc đó chương trình sẽ ép kiểu cho biến.
+var không phải là một kiểu dữ liệu mà là từ khóa hỗ trợ suy luận kiểu dữ liệu tại compile-time. Kiểu dữ liệu sẽ được xác định ngay sau khi gán giá trị cho biến. Lúc đó chương trình sẽ ép kiểu cho biến.
 
 ### Example
 ```csharp
@@ -288,8 +288,8 @@ var b = null;//Lỗi không thể khởi tạo giá trị null cho biến
 
 
 # 👉 Tham khảo thêm:
-### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
-### [Biểu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
+### [Vì sao số thực không thể biễu diễn chính xác?](Why-Floating-Point-Is-Inexact)
+### [Biễu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
 ### [Boxing và Unboxing trong C#](Boxing-Unboxing-In-C#)
 ### [Truyền tham chiếu và tham trị trong C#](Pass-By-Value-Vs-Reference-In-CSharp)
 ### [Sự khác nhau giữa bộ nhớ heap và stack ](Stack-vs-heap)
