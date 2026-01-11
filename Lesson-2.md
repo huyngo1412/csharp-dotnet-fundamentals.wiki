@@ -135,9 +135,15 @@ Decimal: 0.3
 double 0.1 + 0.2 = 0.30000000000000004
 decimal 0.1m + 0.2m = 0.3
 ```
-
 ---
 
+## 3. Kiểu dữ liệu ký tự (Char)
+Trong C#, char là kiểu dữ liệu dùng để lưu trữ một ký tự duy nhất. 
+
+* Biểu diễn ký tự theo chuẩn Unicode (UTF-16)
+* Kích thước: 16-bit (2byte)
+* Một char không phải chuỗi, nó chỉ có thể chứa duy nhất 1 ký tự 
+* Ký tự khi khởi tạo phải đặt trong dấu nháy đơn ' '
 
 
 # 👉 Tham khảo thêm:
