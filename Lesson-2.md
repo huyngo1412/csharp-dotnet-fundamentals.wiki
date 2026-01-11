@@ -250,6 +250,9 @@ ReferenceEquals(str1, str2) (so reference): false
 ```
 
 ---
+7. Kiểu dữ liệu object
+Trong C#, object là kiểu dữ liệu tham chiếu. là kiểu dữ liệu cơ sở của tất cả các kiểu dữ liệu trong C# (cả value type và reference type)
+
 
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
