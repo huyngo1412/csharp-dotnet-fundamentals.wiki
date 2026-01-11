@@ -135,7 +135,7 @@ decimal 0.1m + 0.2m = 0.3
 ```
 ---
 
-## 3. Kiểu dữ liệu ký tự (Char)
+## 4. Kiểu dữ liệu ký tự (Char)
 Trong C#, char là kiểu dữ liệu dùng để lưu trữ một ký tự duy nhất. 
 
 * Biểu diễn ký tự theo chuẩn Unicode (UTF-16)
@@ -153,7 +153,7 @@ Console.WriteLine($"char: {c}");
 char: a
 ```
 
-## 4. Kiểu dữ liệu logic (bool)
+## 5. Kiểu dữ liệu logic (bool)
 Trong C#, bool là kiểu dữ liệu dùng để biễu diễn giá trị logic (Đúng/sai)
 
 Kiểu dữ liệu bool thường được dùng trong điều kiện, so sánh
@@ -182,7 +182,7 @@ Kiểu dữ liệu tham chiếu (Reference Data Types) là kiểu dữ liệu m�
 
 ---
 
-## 5. Kiểu dữ liệu chuỗi (string) 
+## 6. Kiểu dữ liệu chuỗi (string) 
 Trong C#, string là reference type có tính bất biến (immutable).
 
 Bất biến ở đây có nghĩa là đối tượng không thể bị thay đổi sau khi khởi tạo.
@@ -227,6 +227,7 @@ flowchart LR
 
     str1 --> abcd
 ```
+> Lưu ý: Đối tượng `"abc"` chỉ trở thành *eligible for garbage collection* nếu không còn bất kỳ tham chiếu nào khác.
 
 Có hai cách khởi tạo string cho biến nhưng hai cách khởi tạo này sẽ tham chiếu đến hai vùng nhớ riêng biệt
 
