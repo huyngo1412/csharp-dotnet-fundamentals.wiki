@@ -250,8 +250,41 @@ ReferenceEquals(str1, str2) (so reference): false
 ```
 
 ---
-7. Kiểu dữ liệu object
+## 7. Kiểu dữ liệu object
 Trong C#, object là kiểu dữ liệu tham chiếu. là kiểu dữ liệu cơ sở của tất cả các kiểu dữ liệu trong C# (cả value type và reference type)
+
+- Boxing: chuyển value type -> object (đóng gói)
+
+- Unboxing: chuyển object -> value type (mở đóng gói)
+
+- Boxing/Unboxing tốn chi phí (tạo object, copy dữ liệu, ép kiểu).
+
+```csharp
+object o = 10;        // boxing tự động (int -> object)
+int value = 20;
+object boxed = value; // boxing
+int unboxed = (int)boxed; // unboxing (cần cast)
+```
+
+# C.Từ khóa var trong c#
+var không phải là một kiểu dữ liệu mà là từ khóa hổ trợ khai báo biến mà không cần kiểu dữ liệu. Kiểu dữ liệu sẽ được xác định ngay sau khi gán giá trị cho biến. Lúc đó chương trình sẽ ép kiểu cho biến.
+
+### Example
+```csharp
+var v = 20;
+Console.WriteLine($"Type: {v.GetType()}");
+```
+### Output
+```csharp
+Type: System.Int32
+```
+Việc khai báo biến bằng từ khóa var bắt buộc phải khởi tạo giá trị ngay tại thời điểm khai báo và giá trị khai báo không thể là null
+
+
+```csharp
+var a;// Lỗi không khởi tạo giá trị cho biến
+var b = null;//Lỗi không thể khởi tạo giá trị null cho biến
+```
 
 
 # 👉 Tham khảo thêm:
