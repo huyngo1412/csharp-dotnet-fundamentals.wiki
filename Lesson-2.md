@@ -155,6 +155,21 @@ Console.WriteLine($"char: {c}");
 char: a
 ```
 
+## 4. Kiểu dữ liệu logic (bool)
+Trong C#, bool là kiểu dữ liệu dùng để biễu diễn giá trị logic (Đúng/sai)
+
+Kiểu dữ liệu bool thường được dùng trong điều kiện, so sánh
+
+Chỉ có 2 giá trị:
+* true (đúng)
+* false (sai)
+
+### Example
+```csharp
+bool bo = true;
+Console.WriteLine($"bo: {bo}");
+Console.WriteLine($"bo: {bo}"); //Kết quả của phép so sánh là một giá trị bool
+```
 
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
