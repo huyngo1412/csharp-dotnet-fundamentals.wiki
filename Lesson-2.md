@@ -107,6 +107,19 @@ Console.WriteLine($"double 0.1 + 0.2 = {0.1 + 0.2}");
 double 0.1 + 0.2 = 0.30000000000000004
 ```
 
+
+
+---
+## 3. Kiểu dữ liệu số thực (Decimal)
+Trong C#, Decimal là kiểu dữ liệu số thực có độ chính xác cao, được thiết kế cho các ứng dụng tính toán tiền tệ, hay các ứng dụng yêu cầu độ chính xác cao quan trọng hơn hiệu năng.
+
+| Type   | Kích thước  | Phạm vi lưu trữ xấp xỉ |
+|--------|-----------|--------------|
+| `float` | 32-bit  | ±1,5x<sup>10<sup>-45</sup></sup> → ±3,4x<sup>10<sup>38</sup></sup> |
+| `double` | 64-bit  | ±5,0x<sup>10<sup>-324</sup></sup> → ±1,7x<sup>10<sup>308</sup></sup> |
+
 ### 👉 Tham khảo thêm:
+### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
 ### [Biểu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
+
 
