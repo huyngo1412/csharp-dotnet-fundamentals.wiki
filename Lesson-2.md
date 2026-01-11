@@ -168,16 +168,29 @@ bool bo = true;
 Console.WriteLine($"bo: {bo}");
 Console.WriteLine($"bo: {bo}"); //Kết quả của phép so sánh là một giá trị bool
 ```
+---
 
 # B. Kiểu dữ liệu tham chiếu (Reference Types)
-Kiểu dữ liệu tham chiếu (Reference Data Types)  là kiểu dữ liệu mà biến không lưu trực tiếp giá trị, mà lưu địa chỉ trong bộ nhớ của giá trị đó. Nói cách khác, biến tham chiếu tới đối tượng chứ không chứa bản thân dữ liệu.
+Kiểu dữ liệu tham chiếu (Reference Data Types) là kiểu dữ liệu mà biến lưu trữ tham chiếu (reference) đến một đối tượng trong bộ nhớ, thay vì lưu trực tiếp giá trị của đối tượng đó.
 
-Khi nhiều biến cùng tham chiếu đến một vùng, thì khi một biến thay đổi giá trị trong vùng nhớ đó thì tất cả các biến khác cùng tham chiếu đến vùng nhớ đó đều bị ảnh hưởng.(khác với string - string là kiểu dữ liệu tham chiếu bất biến)
+Đối tượng được cấp phát trong managed heap, trong khi biến tham chiếu thường nằm trên stack (hoặc object khác)
+
+Đặc trưng của kiểu tham chiếu
+* Nhiều biến có thể cùng tham chiếu đến một đối tượng
+* Việc thay đổi trạng thái đối tượng thông qua một tham chiếu sẽ ảnh hưởng trực tiếp đến tất cả các tham chiếu còn lại
+* Phép gán giữa hai biến tham chiếu thực chất chỉ sao chép địa chỉ, không sao chép dữ liệu như kiếu giá trị (Value type).
+
+---
+
 ## 5. Kiểu dữ liệu chuỗi (string) 
-String là kiểu dữ liệu tham chiếu nhưng là kiểu bất biến (Immutable) không thể thay đổi giá trị:
+Trong C#, string là reference type có tính bất biến (immutable).
 
-* Không thể sửa nội dung đã tạo
-* Mọi thay đổi thực chất là tạo một chuỗi mới và trỏ biến sang chuỗi mới
+Bất biến ở đây có nghĩa là đối tượng không thể bị thay đổi sau khi khởi tạo.
+
+Mọi thao tác thay đổi chuỗi thực chất là:
+
+* Cấp phát một đối tượng string mới.
+* Cập nhập lại tham chiếu của biến.
 
 ### Example
 ```csharp
@@ -202,11 +215,13 @@ Khi sử dụng toán tử == trong C# sẽ khác với java. Trong khi java v�
 ### Output
 ```
 str1 == str2 (so nội dung): true
-ReferenceEquals(str1, str2) (so reference): false}
+ReferenceEquals(str1, str2) (so reference): false
 ```
 
 
 
+
+---
 
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
@@ -215,6 +230,7 @@ ReferenceEquals(str1, str2) (so reference): false}
 ### [Truyền tham chiếu và tham trị trong C#](Pass-By-Value-Vs-Reference-In-CSharp)
 ### [Sự khác nhau giữa bộ nhớ heap và stack ](Stack-vs-heap)
 ### [Thao tác xử lí chuỗi(string) và string pool?](Lesson-8)
+### [Cách .NET giải phóng bộ nhớ - Garbage Collector (GC)](Garbage-Collector)
 
 
 
