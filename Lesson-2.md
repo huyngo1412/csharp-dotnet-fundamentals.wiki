@@ -145,6 +145,16 @@ Trong C#, char là kiểu dữ liệu dùng để lưu trữ một ký tự duy 
 * Một char không phải chuỗi, nó chỉ có thể chứa duy nhất 1 ký tự 
 * Ký tự khi khởi tạo phải đặt trong dấu nháy đơn ' '
 
+### Example
+```csharp
+char c = 'a';
+Console.WriteLine($"char: {c}");
+```
+### Output
+```
+char: a
+```
+
 
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
