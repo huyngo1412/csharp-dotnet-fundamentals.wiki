@@ -80,5 +80,30 @@ ushort: 65535
 uint  : 4294967295
 ulong : 23
 ```
-## 2. Kiểu dữ liệu số thực (Floating-point / Decimal)
+---
+## 2. Kiểu dữ liệu số thực (Floating-point)
+Có 2 kiểu số thực có thể chứa giá trị là số thập phân: float (32-bits) và double (64-bits)
+
+| Type   | Kích thước  | Phạm vi lưu trữ xấp xỉ |
+|--------|-----------|--------------|
+| `float` | 32-bit  | ±1,5x<sup>10<sup>-45</sup></sup> → ±3,4x<sup>10<sup>38</sup></sup> |
+| `double` | 64-bit  | ±5,0x<sup>10<sup>-324</sup></sup> → ±1,7x<sup>10<sup>308</sup></sup> |
+
+
+* float (32-bit): Hậu tố f/F
+
+* double: Là kiểu dữ liệu mặc định cho số thực
+
+Lưu ý: Số thực không phải lúc nào cũng lưu chính xác trong ngôn ngữ lập trình. 
+
+Số thực không phải lúc nào cũng được lưu trữ chính xác.
+Ví dụ: 0.1 + 0.2 = 0.3 về mặt toán học, nhưng khi biểu diễn dưới dạng nhị phân, 0.1 và 0.2 là các số thập phân vô hạn. Máy tính phải làm tròn để phù hợp với dung lượng lưu trữ, nên dẫn đến sai số.
+### Example
+```csharp
+Console.WriteLine($"double 0.1 + 0.2 = {0.1 + 0.2}");
+```
+### Output
+```
+double 0.1 + 0.2 = 0.30000000000000004
+```
 
