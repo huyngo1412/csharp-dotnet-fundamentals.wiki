@@ -30,16 +30,16 @@ Phạm vi lưu trữ của kiểu số nguyên phụ thuộc vào số bit:
 
 ### Bảng phạm vi các kiểu số nguyên
 
-| Type   | Kích thước | Dạng | Phạm vi lưu trữ |
-|--------|-----------|------|----------------|
-| `sbyte` | 8-bit  | Có dấu | −128 → 127 |
-| `short` | 16-bit | Có dấu | −32768 → 32767 |
-| `int`   | 32-bit | Có dấu | −2<sup>31</sup> → 2<sup>31</sup> − 1 |
-| `long`  | 64-bit | Có dấu | −2<sup>63</sup> → 2<sup>63</sup> − 1 |
-| `byte`  | 8-bit  | Không dấu | 0 → 255 |
-| `ushort`| 16-bit | Không dấu | 0 → 65535 |
-| `uint`  | 32-bit | Không dấu | 0 → 2<sup>32</sup> − 1 |
-| `ulong` | 64-bit | Không dấu | 0 → 2<sup>64</sup> − 1 |
+| Type   | Kích thước | Dạng | Phạm vi lưu trữ | Hậu tố |
+|--------|-----------|------|----------------|-----|
+| `sbyte` | 8-bit  | Có dấu | −128 → 127 |  |
+| `short` | 16-bit | Có dấu | −32768 → 32767 |  |
+| `int`   | 32-bit | Có dấu | −2<sup>31</sup> → 2<sup>31</sup> − 1 |  |
+| `long`  | 64-bit | Có dấu | −2<sup>63</sup> → 2<sup>63</sup> − 1 | L |
+| `byte`  | 8-bit  | Không dấu | 0 → 255 |  |
+| `ushort`| 16-bit | Không dấu | 0 → 65535 |  |
+| `uint`  | 32-bit | Không dấu | 0 → 2<sup>32</sup> − 1 |  |
+| `ulong` | 64-bit | Không dấu | 0 → 2<sup>64</sup> − 1 | ul/UL |
 
 ---
 
@@ -84,10 +84,10 @@ ulong : 23
 ## 2. Kiểu dữ liệu số thực (Floating-point)
 Có 2 kiểu số thực có thể chứa giá trị là số thập phân: float (32-bits) và double (64-bits)
 
-| Type   | Kích thước  | Phạm vi lưu trữ xấp xỉ |
-|--------|-----------|--------------|
-| `float` | 32-bit  | ±1,5x<sup>10<sup>-45</sup></sup> → ±3,4x<sup>10<sup>38</sup></sup> |
-| `double` | 64-bit  | ±5,0x<sup>10<sup>-324</sup></sup> → ±1,7x<sup>10<sup>308</sup></sup> |
+| Type   | Kích thước  | Phạm vi lưu trữ xấp xỉ |Hậu tố|
+|--------|-----------|--------------|--------------|
+| `float` | 32-bit  | ±1,5x<sup>10<sup>-45</sup></sup> → ±3,4x<sup>10<sup>38</sup></sup> | f/F |
+| `double` | 64-bit  | ±5,0x<sup>10<sup>-324</sup></sup> → ±1,7x<sup>10<sup>308</sup></sup> |  |
 
 
 * float (32-bit): Hậu tố f/F
@@ -113,11 +113,13 @@ double 0.1 + 0.2 = 0.30000000000000004
 ## 3. Kiểu dữ liệu số thực (Decimal)
 Trong C#, Decimal là kiểu dữ liệu số thực có độ chính xác cao, được thiết kế cho các ứng dụng tính toán tiền tệ, hay các ứng dụng yêu cầu độ chính xác cao quan trọng hơn hiệu năng.
 
-| Type   | Kích thước  | Phạm vi lưu trữ xấp xỉ |
-|--------|-----------|--------------|
-| `float` | 32-bit  | ±1,5x<sup>10<sup>-45</sup></sup> → ±3,4x<sup>10<sup>38</sup></sup> |
-| `double` | 64-bit  | ±5,0x<sup>10<sup>-324</sup></sup> → ±1,7x<sup>10<sup>308</sup></sup> |
+| Type   | Kích thước  | Phạm vi lưu trữ xấp xỉ |Hậu tố|
+|--------|-----------|--------------|--------------|
+| `Decimal` | 128-bit  | ±1,0x<sup>10<sup>-28</sup></sup> → ±7,9228x<sup>10<sup>28</sup></sup> | m/M |
 
+```csharp
+De
+```
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
 ### [Biểu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
