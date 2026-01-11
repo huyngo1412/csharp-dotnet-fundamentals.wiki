@@ -173,9 +173,9 @@ Console.WriteLine($"bo: {bo}"); //Kết quả của phép so sánh là một gi�
 # B. Kiểu dữ liệu tham chiếu (Reference Types)
 Kiểu dữ liệu tham chiếu (Reference Data Types) là kiểu dữ liệu mà biến lưu trữ tham chiếu (reference) đến một đối tượng trong bộ nhớ, thay vì lưu trực tiếp giá trị của đối tượng đó.
 
-Đối tượng được cấp phát trong managed heap, trong khi biến tham chiếu thường nằm trên stack (hoặc object khác)
+Biến tham chiếu không có vị trí lưu trữ cố định: có thể tồn tại trong stack frame logic, heap (field), hoặc register tùy ngữ cảnh và tối ưu JIT
 
-Đặc trưng của kiểu tham chiếu
+Đặc trưng 
 * Nhiều biến có thể cùng tham chiếu đến một đối tượng
 * Việc thay đổi trạng thái đối tượng thông qua một tham chiếu sẽ ảnh hưởng trực tiếp đến tất cả các tham chiếu còn lại
 * Phép gán giữa hai biến tham chiếu thực chất chỉ sao chép địa chỉ, không sao chép dữ liệu như kiếu giá trị (Value type).
@@ -267,7 +267,7 @@ int unboxed = (int)boxed; // unboxing (cần cast)
 ```
 
 # C.Từ khóa var trong c#
-var không phải là một kiểu dữ liệu mà là từ khóa hổ trợ khai báo biến mà không cần kiểu dữ liệu. Kiểu dữ liệu sẽ được xác định ngay sau khi gán giá trị cho biến. Lúc đó chương trình sẽ ép kiểu cho biến.
+var không phải là một kiểu dữ liệu mà là từ khóa hổ trợ suy luận kiểu dữ liệu tại compile-time. Kiểu dữ liệu sẽ được xác định ngay sau khi gán giá trị cho biến. Lúc đó chương trình sẽ ép kiểu cho biến.
 
 ### Example
 ```csharp
