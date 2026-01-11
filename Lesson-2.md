@@ -107,3 +107,6 @@ Console.WriteLine($"double 0.1 + 0.2 = {0.1 + 0.2}");
 double 0.1 + 0.2 = 0.30000000000000004
 ```
 
+### Các thức chuyển đổi hệ thập phân sang nhị phân chính xác hơn
+ [Biểu diễn số thực chính xác bằng nhị phân](Decimal-to-Binary-Fixed-Point-Conversion)
+
