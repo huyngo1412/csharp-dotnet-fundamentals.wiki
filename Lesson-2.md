@@ -123,7 +123,6 @@ Trong C#, Decimal là kiểu dữ liệu số thực có độ chính xác cao, 
 ### [Biểu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
 ### [Thao tác xử lí chuỗi(string) và string pool?](Lesson-8)
 ### [Boxing và Unboxing trong C#](Boxing-Unboxing-In-C#)
-
-
+### [Truyền tham chiếu và tham trị trong C#](Pass-By-Value-Vs-Reference-In-CSharp)
 
 
