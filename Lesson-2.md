@@ -124,8 +124,9 @@ Console.WriteLine();
 # 👉 Tham khảo thêm:
 ### [Vì sao số thực không thể biểu diễn chính xác?](Why-Floating-Point-Is-Inexact)
 ### [Biểu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
-### [Thao tác xử lí chuỗi(string) và string pool?](Lesson-8)
 ### [Boxing và Unboxing trong C#](Boxing-Unboxing-In-C#)
 ### [Truyền tham chiếu và tham trị trong C#](Pass-By-Value-Vs-Reference-In-CSharp)
+### [Thao tác xử lí chuỗi(string) và string pool?](Lesson-8)
+
 
 
