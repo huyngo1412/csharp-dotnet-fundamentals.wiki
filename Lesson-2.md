@@ -198,6 +198,36 @@ string str1 = "abc"; // Biến str1 đang tham chiếu đến vùng nhớ chứa
 str1 = str1 + "d"; // Tạo chuỗi mới và trỏ sang vùng nhớ chứa "abcd"
 ```
 
+```mermaid
+flowchart LR
+    subgraph Reference Variable
+        str1[str1]
+    end
+
+    subgraph ManagedHeap["Managed Heap"]
+        abc["abc"]
+        abcd["abcd"]
+    end
+
+    str1 --> abc
+```
+
+###  Sau khi thao tác thay đổi string 
+
+```mermaid
+flowchart LR
+    subgraph Reference Variable
+        str1[str1]
+    end
+
+    subgraph ManagedHeap["Managed Heap"]
+        abc["abc"]
+        abcd["abcd"]
+    end
+
+    str1 --> abcd
+```
+
 Có hai cách khởi tạo string cho biến nhưng hai cách khởi tạo này sẽ tham chiếu đến hai vùng nhớ riêng biệt
 
 ### Example
@@ -217,9 +247,6 @@ Khi sử dụng toán tử == trong C# sẽ khác với java. Trong khi java v�
 str1 == str2 (so nội dung): true
 ReferenceEquals(str1, str2) (so reference): false
 ```
-
-
-
 
 ---
 
