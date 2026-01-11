@@ -94,9 +94,9 @@ Có 2 kiểu số thực có thể chứa giá trị là số thập phân: floa
 
 * double: Là kiểu dữ liệu mặc định cho số thực
 
-Lưu ý: Số thực không phải lúc nào cũng lưu chính xác trong ngôn ngữ lập trình. 
+**Lưu ý:** Số thực không phải lúc nào cũng được lưu trữ chính xác trong máy tính.
+Nguyên nhân là do cách biểu diễn nhị phân của số thực.
 
-Số thực không phải lúc nào cũng được lưu trữ chính xác.
 Ví dụ: 0.1 + 0.2 = 0.3 về mặt toán học, nhưng khi biểu diễn dưới dạng nhị phân, 0.1 và 0.2 là các số thập phân vô hạn. Máy tính phải làm tròn để phù hợp với dung lượng lưu trữ, nên dẫn đến sai số.
 ### Example
 ```csharp
@@ -107,6 +107,6 @@ Console.WriteLine($"double 0.1 + 0.2 = {0.1 + 0.2}");
 double 0.1 + 0.2 = 0.30000000000000004
 ```
 
-### Các thức chuyển đổi hệ thập phân sang nhị phân chính xác hơn
- [Biểu diễn số thực chính xác bằng nhị phân](Decimal-to-Binary-Fixed-Point-Conversion)
+### 👉 Tham khảo thêm:
+### [Biểu diễn số thực chính xác bằng nhị phân (Fixed-point)](Decimal-to-Binary-Fixed-Point-Conversion)
 
