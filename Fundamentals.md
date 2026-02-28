@@ -4,7 +4,7 @@
 
  [Lesson 1: Biến trong C#](Lesson-1)
 
- [Lesson 2: Các kiểu dữ liệu, ép kiểu trong C#](Lesson-2)
+ [Lesson 2: Các kiểu dữ liệu](Lesson-2)
 
  [Lesson 3: Toán tử trong C#, câu lệnh điều kiện ](Lesson-3)
 
