@@ -192,3 +192,65 @@ j < k: True
 j >= k: False
 j <= k: True
 ```
+
+# E. TOÁN TỬ LOGIC (LOGICAL OPERATORS)
+
+Toán tử logic được sử dụng để kết hợp hoặc đảo ngược các biểu thức điều kiện.  
+Kết quả trả về luôn là kiểu `bool` (`true` hoặc `false`).
+
+---
+
+## Các toán tử logic
+
+| Toán tử | Tên | Ý nghĩa |
+|----------|------|----------|
+| `&&` | AND logic | Đúng khi **cả hai** biểu thức đều đúng |
+| `||` | OR logic | Đúng khi **ít nhất một** biểu thức đúng |
+| `!`  | NOT logic | Đảo ngược giá trị boolean |
+
+---
+
+## Giải thích chi tiết
+
+### 1. AND (`&&`)
+
+- Chỉ trả về `true` khi **cả hai điều kiện đều true**
+- Nếu một điều kiện `false` → kết quả là `false`
+
+### 2. OR (`||`)
+
+- Trả về `true` khi **ít nhất một điều kiện true**
+- Chỉ trả về `false` khi cả hai điều kiện đều `false`
+
+### 3. NOT (`!`)
+
+- Đảo ngược giá trị:
+  - `true` → `false`
+  - `false` → `true`
+
+---
+
+## Example
+
+```csharp
+bool yes = true, no = false;
+
+Console.WriteLine("yes: true, no: false");
+Console.WriteLine(yes && yes);
+Console.WriteLine(yes && no);
+Console.WriteLine(yes || no);
+Console.WriteLine(no || no);
+Console.WriteLine(!yes);
+Console.WriteLine(!no);
+```
+
+## Output
+```
+yes: true, no: false
+True
+False
+True
+False
+False
+True
+```
