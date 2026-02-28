@@ -143,3 +143,52 @@ Giá trị cuối cùng của h: 7
 i-- return: 0
 Giá trị cuối cùng của i: -1
 ```
+
+# D. TOÁN TỬ SO SÁNH (COMPARISON OPERATORS)
+
+Toán tử so sánh dùng để so sánh hai giá trị.  
+Kết quả của phép so sánh luôn là một giá trị kiểu `bool`:
+
+- `true`
+- `false`
+
+---
+
+## Các toán tử so sánh
+
+| Toán tử | Ý nghĩa |
+|----------|----------|
+| `==` | Bằng |
+| `!=` | Khác |
+| `>`  | Lớn hơn |
+| `<`  | Nhỏ hơn |
+| `>=` | Lớn hơn hoặc bằng |
+| `<=` | Nhỏ hơn hoặc bằng |
+
+---
+
+## Example
+
+```csharp
+int j = 10, k = 20;
+
+Console.WriteLine("\n------------- Toán tử so sánh -------------");
+Console.WriteLine($"j: {j}, k: {k}");
+Console.WriteLine($"j == k: {j == k}");
+Console.WriteLine($"j != k: {j != k}");
+Console.WriteLine($"j > k: {j > k}");
+Console.WriteLine($"j < k: {j < k}");
+Console.WriteLine($"j >= k: {j >= k}");
+Console.WriteLine($"j <= k: {j <= k}");
+```
+
+## Output
+```
+j: 10, k: 20
+j == k: False
+j != k: True
+j > k: False
+j < k: True
+j >= k: False
+j <= k: True
+```
