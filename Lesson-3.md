@@ -1,0 +1,78 @@
+# TOÁN TỬ TRONG C#
+Trong C#, toán tử là các ký hiệu đặc biệt thực hiện các phép toán trên biến hoặc giá trị. Đây là một phần cơ bản của ngôn ngữ, đóng vai trò quan trọng trong việc thực hiện các phép toán khác nhau. Toán tử nhận một hoặc nhiều toán hạng và thực hiện phép toán để tạo ra kết quả.
+
+C# có một tập hợp các toán tử có thể được phân loại thành nhiều nhóm khác nhau dựa trên chức năng của chúng. Được phân loại như sau:
+* Toán tử số học (Arithmetic Operators)
+* Toán tử quan hệ (Relational Operators)
+* Toán tử logic (Logical Operators)
+* Toán tử gán (Assignment Operators)
+* Toán tử tăng và giảm (Increment and Decrement Operators)
+* Toán tử thao tác bit (Bitwise Operators)
+* Toán tử ba ngôi (Ternary Operator)
+* Toán tử kết hợp null (Null Coalescing Operator)
+# A. TOÁN TỬ SỐ HỌC (ARITHMETIC OPERATORS)
+Toán tử số học được sử dụng để thực hiện các phép toán toán học cơ bản trên các giá trị số.
+* Cộng ( + )
+* Trừ ( - )
+* Nhân ( * )
+* Chia ( / )
+* Chia lấy dư ( % )
+### Example
+
+```csharp
+int a = 8, b = 4;
+Console.WriteLine($"Phép cộng: {a} + {b} = {a + b}");
+Console.WriteLine($"Phép trừ: {a} - {b} = {a - b}");
+Console.WriteLine($"Phép nhân: {a} * {b} = {a * b}");
+Console.WriteLine($"Phép chia: {a} / {b} = {a / b}");
+Console.WriteLine($"Phép chia lấy dư: {a} % {b} = {a % b}");
+```
+### Output
+```
+Phép cộng: 8 + 4 = 12
+Phép trừ: 8 - 4 = 4
+Phép nhân: 8 * 4 = 32
+Phép chia: 8 / 4 = 2
+Phép chia lấy dư: 8 % 4 = 0
+```
+
+# B. TOÁN TỬ GÁN (ASSIGNMENT OPERATORS)
+
+Toán tử gán dùng để gán giá trị cho biến.
+
+Ngoài toán tử gán cơ bản `=`, C# còn cung cấp các **toán tử gán kết hợp** (compound assignment operators).  
+Các toán tử này thực hiện phép toán trước, sau đó gán lại kết quả cho chính biến đó.
+
+---
+
+## Các toán tử gán kết hợp
+
+| Toán tử | Ý nghĩa | Tương đương |
+|----------|----------|--------------|
+| `+=` | Cộng rồi gán | `a = a + b` |
+| `-=` | Trừ rồi gán | `a = a - b` |
+| `*=` | Nhân rồi gán | `a = a * b` |
+| `/=` | Chia rồi gán | `a = a / b` |
+| `%=` | Chia dư rồi gán | `a = a % b` |
+
+---
+
+### Example
+
+```csharp
+int c = 10, d = 20, e = 30, f = 40, g = 50;
+Console.WriteLine($"Toán tử cộng gán (c += 5): {c += 5}");
+Console.WriteLine($"Toán tử trừ gán (d -= 3): {d -= 3}");
+Console.WriteLine($"Toán tử nhân gán (e *= 2): {e *= 2}");
+Console.WriteLine($"Toán tử chia gán (f /= 4): {f /= 4}");
+Console.WriteLine($"Toán tử chia lấy dư gán (g %= 3): {g %= 3}");
+```
+
+### Output
+```
+Toán tử cộng gán (c += 5): 15
+Toán tử trừ gán (d -= 3): 17
+Toán tử nhân gán (e *= 2): 60
+Toán tử chia gán (f /= 4): 10
+Toán tử chia lấy dư gán (g %= 3): 2
+```
