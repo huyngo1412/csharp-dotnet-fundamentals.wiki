@@ -234,7 +234,6 @@ Kết quả trả về luôn là kiểu `bool` (`true` hoặc `false`).
 
 ```csharp
 bool yes = true, no = false;
-
 Console.WriteLine("yes: true, no: false");
 Console.WriteLine(yes && yes);
 Console.WriteLine(yes && no);
