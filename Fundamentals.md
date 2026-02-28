@@ -6,7 +6,7 @@
 
  [Lesson 2: Các kiểu dữ liệu](Lesson-2)
 
- [Lesson 3: Toán tử trong C#, câu lệnh điều kiện ](Lesson-3)
+ [Lesson 3: Toán tử trong C# ](Lesson-3)
 
  [Lesson 4: Câu lệnh điều kiện ](Lesson-4)
 
