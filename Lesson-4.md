@@ -1,17 +1,11 @@
 
-# CÂU LỆNH ĐIỀU KIỆN TRONG (CẤU TRÚC RẼ NHÁNH) C# (IF - ELSE, SWITCH - CASE)
+# CÁC CÂU LỆNH ĐIỀU KIỆN (CẤU TRÚC RẼ NHÁNH) TRONG C# 
 
 Trong C#, cấu trúc rẽ nhánh dùng để kiểm soát luồng thực thi của chương trình dựa trên điều kiện.
 
-Các cấu trúc rẽ nhánh gồm:
-- if
-- if - else
-- if - else if - else (if ladder)
-- switch - case
-
 ---
 
-# I. CÂU LỆNH IF
+# A. CÂU LỆNH IF
 
 ## Cú pháp
 
@@ -22,7 +16,7 @@ if (điều kiện)
 }
 ```
 
-## Ví dụ
+## Example
 
 ```csharp
 if (6 > 5)
@@ -31,9 +25,15 @@ if (6 > 5)
 }
 ```
 
+## Output
+
+```
+Điều kiện đúng
+```
+
 ---
 
-# II. CÂU LỆNH IF - ELSE
+# B. CÂU LỆNH IF - ELSE
 
 ## Cú pháp
 
@@ -48,43 +48,35 @@ else
 }
 ```
 
-## Ví dụ
+## Example
 
 ```csharp
 int a = 4;
 
 if (a > 5)
 {
-    Console.WriteLine("Điều kiện đúng");
+    Console.WriteLine("true");
 }
 else
 {
-    Console.WriteLine("Điều kiện sai");
+    Console.WriteLine("false");
 }
+```
+
+## Output
+
+```
+false
 ```
 
 ---
 
-# III. IF - ELSE IF - ELSE (IF LADDER)
+# C. IF - ELSE IF - ELSE (IF LADDER)
 
 Dùng khi có nhiều điều kiện cần kiểm tra.
 Chương trình sẽ kiểm tra từ trên xuống, khi gặp điều kiện đúng đầu tiên sẽ dừng lại.
 
-## Cú pháp
-
-```csharp
-if (điều kiện 1)
-{
-}
-else if (điều kiện 2)
-{
-}
-else
-{
-}
-```
-
-## Ví dụ
+## Example
 
 ```csharp
 int score = 85;
@@ -107,27 +99,63 @@ else
 }
 ```
 
+## Output
+
+```
+Giỏi
+```
+
 ---
 
-# IV. SWITCH - CASE
+# D. SWITCH - CASE
 
 Dùng khi so sánh một biến với nhiều giá trị cụ thể.
 
-## Cú pháp
+## Example
 
 ```csharp
-switch (biến)
+int day = 3;
+
+switch (day)
 {
-    case giá_trị_1:
+    case 1:
+        Console.WriteLine("Thứ Hai");
         break;
-    case giá_trị_2:
+    case 2:
+        Console.WriteLine("Thứ Ba");
+        break;
+    case 3:
+        Console.WriteLine("Thứ Tư");
+        break;
+    case 4:
+        Console.WriteLine("Thứ Năm");
+        break;
+    case 5:
+        Console.WriteLine("Thứ Sáu");
+        break;
+    case 6:
+        Console.WriteLine("Thứ Bảy");
+        break;
+    case 7:
+        Console.WriteLine("Chủ Nhật");
         break;
     default:
+        Console.WriteLine("Giá trị không hợp lệ");
         break;
 }
 ```
 
-## Ví dụ nhập từ người dùng
+## Output
+
+```
+Thứ Tư
+```
+
+---
+
+# E. SWITCH - CASE (NHẬP TỪ NGƯỜI DÙNG)
+
+## Example
 
 ```csharp
 Console.Write("Nhập số thứ trong tuần (1 - 7): ");
@@ -168,9 +196,16 @@ else
 }
 ```
 
+## Output (Ví dụ người dùng nhập 5)
+
+```
+Nhập số thứ trong tuần (1 - 7): 5
+Thứ Sáu
+```
+
 ---
 
-# V. KHI NÀO DÙNG IF, KHI NÀO DÙNG SWITCH?
+# F. KẾT LUẬN
 
 ## Dùng IF khi:
 - So sánh khoảng giá trị (> < >= <=)
