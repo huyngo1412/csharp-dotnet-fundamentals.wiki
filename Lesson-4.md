@@ -223,4 +223,4 @@ Thứ Sáu
 
 - if linh hoạt hơn
 - switch gọn gàng hơn khi có nhiều giá trị cố định
-- Chọn đúng cấu trúc giúp code dễ đọc và dễ bảo trì
+- Không nên sử dụng quá nhiều điều kiện lồng vào nhau rất khó để đọc
