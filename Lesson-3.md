@@ -76,3 +76,70 @@ Toán tử nhân gán (e *= 2): 60
 Toán tử chia gán (f /= 4): 10
 Toán tử chia lấy dư gán (g %= 3): 2
 ```
+
+# C. TOÁN TỬ TĂNG VÀ GIẢM (INCREMENT AND DECREMENT OPERATORS)
+
+Toán tử tăng (`++`) và giảm (`--`) dùng để tăng hoặc giảm giá trị của biến lên 1 đơn vị.
+
+---
+
+## 1. Toán tử tăng (++)
+
+| Cách viết | Ý nghĩa |
+|-----------|----------|
+| `++a` | Tăng trước (tiền tố - prefix) |
+| `a++` | Tăng sau (hậu tố - postfix) |
+
+### Phân biệt:
+
+- `++a` → Tăng giá trị trước, sau đó mới trả về kết quả
+- `a++` → Trả về giá trị hiện tại trước, sau đó mới tăng
+
+---
+
+## 2. Toán tử giảm (--)
+
+| Cách viết | Ý nghĩa |
+|-----------|----------|
+| `--a` | Giảm trước (tiền tố - prefix) |
+| `a--` | Giảm sau (hậu tố - postfix) |
+
+### Phân biệt:
+
+- `--a` → Giảm giá trị trước, sau đó trả về kết quả
+- `a--` → Trả về giá trị hiện tại trước, sau đó mới giảm
+
+---
+
+## Example
+
+```csharp
+int h = 5;
+// Pre-increment
+Console.WriteLine($"++h return: {++h}");
+
+// Post-increment
+Console.WriteLine($"h++ return: {h++}");
+
+Console.WriteLine($"Giá trị cuối cùng của h: {h}");
+
+int i = 1;
+
+// Pre-decrement
+Console.WriteLine($"--i return: {--i}");
+
+// Post-decrement
+Console.WriteLine($"i-- return: {i--}");
+
+Console.WriteLine($"Giá trị cuối cùng của i: {i}");
+```
+
+### Output
+```
+++h return: 6
+h++ return: 6
+Giá trị cuối cùng của h: 7
+--i return: 0
+i-- return: 0
+Giá trị cuối cùng của i: -1
+```
