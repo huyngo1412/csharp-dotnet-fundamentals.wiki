@@ -8,11 +8,11 @@
 
  [Lesson 3: Toán tử trong C# ](Lesson-3)
 
- [Lesson 4: Hàm và phương thức (Functions)](Lesson-4)
+ [Lesson 4: Các câu lệnh điều kiện](Lesson-4)
 
- [Lesson 5: Các câu lệnh điều kiện](Lesson-5)
+ [Lesson 5: Vòng lặp](Lesson-5)
 
- [Lesson 6: Vòng lặp](Lesson-6)
+ [Lesson 6: Hàm và phương thức (Functions)](Lesson-6)
 
  [Lesson 7: Mảng và kiểu dữ liệu Object](Lesson-7)
 
