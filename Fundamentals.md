@@ -8,13 +8,15 @@
 
  [Lesson 3: Toán tử trong C#, câu lệnh điều kiện ](Lesson-3)
 
- [Lesson 4: Vòng lặp](Lesson-4)
+ [Lesson 4: Câu lệnh điều kiện ](Lesson-4)
 
- [Lesson 5: Hàm và phương thức (Functions)](Lesson-5)
+ [Lesson 5: Vòng lặp](Lesson-5)
 
- [Lesson 6: Mảng và kiểu dữ liệu Object](Lesson-6)
+ [Lesson 6: Hàm và phương thức (Functions)](Lesson-6)
 
- [Lesson 7: Chuỗi (String)](Lesson-7)
+ [Lesson 7: Mảng và kiểu dữ liệu Object](Lesson-7)
 
- [Lesson 8: Debugging](Lesson-8)
+ [Lesson 8: Chuỗi (String)](Lesson-8)
+
+ [Lesson 9: Debugging](Lesson-9)
 
